@@ -8,6 +8,7 @@ import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
+
 import java.time.LocalDate;
 import java.util.List;
 
@@ -19,9 +20,15 @@ public class DemoData implements CommandLineRunner {
     private final CatalogService catalog;
     private final AssignmentService assignments;
     private final QuizService quizzes;
+
     public DemoData(UserRepository repo, UserService users, CatalogService catalog, AssignmentService assignments, QuizService quizzes) {
-        this.repo = repo; this.users = users; this.catalog = catalog; this.assignments = assignments; this.quizzes = quizzes;
+        this.repo = repo;
+        this.users = users;
+        this.catalog = catalog;
+        this.assignments = assignments;
+        this.quizzes = quizzes;
     }
+
     @Override
     @Transactional
     public void run(String... args) {
