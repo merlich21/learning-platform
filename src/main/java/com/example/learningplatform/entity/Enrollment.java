@@ -2,6 +2,7 @@ package com.example.learningplatform.entity;
 
 import jakarta.persistence.*;
 import com.example.learningplatform.enums.*;
+
 import java.time.*;
 import java.util.*;
 
@@ -23,12 +24,35 @@ public class Enrollment extends BaseEntity {
     @Column(nullable = false, length = 30)
     private EnrollmentStatus status;
 
-    public User getUser() { return user; }
-    public void setUser(User user) { this.user = user; }
-    public Course getCourse() { return course; }
-    public void setCourse(Course course) { this.course = course; }
-    public LocalDate getEnrollDate() { return enrollDate; }
-    public void setEnrollDate(LocalDate enrollDate) { this.enrollDate = enrollDate; }
-    public EnrollmentStatus getStatus() { return status; }
-    public void setStatus(EnrollmentStatus status) { this.status = status; }
+    public User getUser() {
+        return user;
+    }
+
+    public void setUser(User user) {
+        this.user = user;
+    }
+
+    public Course getCourse() {
+        return course;
+    }
+
+    public void setCourse(Course course) {
+        this.course = course;
+    }
+
+    public LocalDate getEnrollDate() {
+        return enrollDate;
+    }
+
+    public void setEnrollDate(LocalDate enrollDate) {
+        this.enrollDate = enrollDate;
+    }
+
+    public EnrollmentStatus getStatus() {
+        return status;
+    }
+
+    public void setStatus(EnrollmentStatus status) {
+        this.status = status;
+    }
 }

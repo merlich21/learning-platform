@@ -2,6 +2,7 @@ package com.example.learningplatform.entity;
 
 import jakarta.persistence.*;
 import com.example.learningplatform.enums.*;
+
 import java.time.*;
 import java.util.*;
 
@@ -36,17 +37,55 @@ public class User extends BaseEntity {
     @OneToMany(mappedBy = "student", fetch = FetchType.LAZY)
     private List<CourseReview> reviews = new ArrayList<>();
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
-    public String getEmail() { return email; }
-    public void setEmail(String email) { this.email = email; }
-    public UserRole getRole() { return role; }
-    public void setRole(UserRole role) { this.role = role; }
-    public Profile getProfile() { return profile; }
-    public void setProfile(Profile profile) { this.profile = profile; }
-    public List<Course> getCoursesTaught() { return coursesTaught; }
-    public List<Enrollment> getEnrollments() { return enrollments; }
-    public List<Submission> getSubmissions() { return submissions; }
-    public List<QuizSubmission> getQuizSubmissions() { return quizSubmissions; }
-    public List<CourseReview> getReviews() { return reviews; }
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public UserRole getRole() {
+        return role;
+    }
+
+    public void setRole(UserRole role) {
+        this.role = role;
+    }
+
+    public Profile getProfile() {
+        return profile;
+    }
+
+    public void setProfile(Profile profile) {
+        this.profile = profile;
+    }
+
+    public List<Course> getCoursesTaught() {
+        return coursesTaught;
+    }
+
+    public List<Enrollment> getEnrollments() {
+        return enrollments;
+    }
+
+    public List<Submission> getSubmissions() {
+        return submissions;
+    }
+
+    public List<QuizSubmission> getQuizSubmissions() {
+        return quizSubmissions;
+    }
+
+    public List<CourseReview> getReviews() {
+        return reviews;
+    }
 }

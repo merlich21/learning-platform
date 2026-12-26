@@ -2,6 +2,7 @@ package com.example.learningplatform.entity;
 
 import jakarta.persistence.*;
 import com.example.learningplatform.enums.*;
+
 import java.time.*;
 import java.util.*;
 
@@ -23,13 +24,33 @@ public class Question extends BaseEntity {
     @OrderBy("id ASC")
     private List<AnswerOption> options = new ArrayList<>();
 
-    public Quiz getQuiz() { return quiz; }
-    public void setQuiz(Quiz quiz) { this.quiz = quiz; }
-    public String getText() { return text; }
-    public void setText(String text) { this.text = text; }
-    public QuestionType getType() { return type; }
-    public void setType(QuestionType type) { this.type = type; }
-    public List<AnswerOption> getOptions() { return options; }
+    public Quiz getQuiz() {
+        return quiz;
+    }
+
+    public void setQuiz(Quiz quiz) {
+        this.quiz = quiz;
+    }
+
+    public String getText() {
+        return text;
+    }
+
+    public void setText(String text) {
+        this.text = text;
+    }
+
+    public QuestionType getType() {
+        return type;
+    }
+
+    public void setType(QuestionType type) {
+        this.type = type;
+    }
+
+    public List<AnswerOption> getOptions() {
+        return options;
+    }
 
     public void addOption(AnswerOption option) {
         options.add(option);

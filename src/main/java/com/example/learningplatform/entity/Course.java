@@ -2,6 +2,7 @@ package com.example.learningplatform.entity;
 
 import jakarta.persistence.*;
 import com.example.learningplatform.enums.*;
+
 import java.time.*;
 import java.util.*;
 
@@ -40,31 +41,80 @@ public class Course extends BaseEntity {
     @JoinTable(name = "course_tag", joinColumns = @JoinColumn(name = "course_id"), inverseJoinColumns = @JoinColumn(name = "tag_id"))
     private Set<Tag> tags = new LinkedHashSet<>();
 
-    public String getTitle() { return title; }
-    public void setTitle(String title) { this.title = title; }
-    public String getDescription() { return description; }
-    public void setDescription(String description) { this.description = description; }
-    public Category getCategory() { return category; }
-    public void setCategory(Category category) { this.category = category; }
-    public User getTeacher() { return teacher; }
-    public void setTeacher(User teacher) { this.teacher = teacher; }
-    public Integer getDuration() { return duration; }
-    public void setDuration(Integer duration) { this.duration = duration; }
-    public LocalDate getStartDate() { return startDate; }
-    public void setStartDate(LocalDate startDate) { this.startDate = startDate; }
-    public List<Module> getModules() { return modules; }
-    public List<Enrollment> getEnrollments() { return enrollments; }
-    public List<CourseReview> getReviews() { return reviews; }
-    public Set<Tag> getTags() { return tags; }
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    public Category getCategory() {
+        return category;
+    }
+
+    public void setCategory(Category category) {
+        this.category = category;
+    }
+
+    public User getTeacher() {
+        return teacher;
+    }
+
+    public void setTeacher(User teacher) {
+        this.teacher = teacher;
+    }
+
+    public Integer getDuration() {
+        return duration;
+    }
+
+    public void setDuration(Integer duration) {
+        this.duration = duration;
+    }
+
+    public LocalDate getStartDate() {
+        return startDate;
+    }
+
+    public void setStartDate(LocalDate startDate) {
+        this.startDate = startDate;
+    }
+
+    public List<Module> getModules() {
+        return modules;
+    }
+
+    public List<Enrollment> getEnrollments() {
+        return enrollments;
+    }
+
+    public List<CourseReview> getReviews() {
+        return reviews;
+    }
+
+    public Set<Tag> getTags() {
+        return tags;
+    }
 
     public void addModule(Module module) {
         modules.add(module);
         module.setCourse(this);
     }
+
     public void addTag(Tag tag) {
         tags.add(tag);
         tag.getCourses().add(this);
     }
+
     public void removeTag(Tag tag) {
         tags.remove(tag);
         tag.getCourses().remove(this);

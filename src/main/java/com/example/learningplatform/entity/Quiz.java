@@ -2,6 +2,7 @@ package com.example.learningplatform.entity;
 
 import jakarta.persistence.*;
 import com.example.learningplatform.enums.*;
+
 import java.time.*;
 import java.util.*;
 
@@ -24,14 +25,37 @@ public class Quiz extends BaseEntity {
     @OneToMany(mappedBy = "quiz", fetch = FetchType.LAZY)
     private List<QuizSubmission> quizSubmissions = new ArrayList<>();
 
-    public Module getModule() { return module; }
-    public void setModule(Module module) { this.module = module; }
-    public String getTitle() { return title; }
-    public void setTitle(String title) { this.title = title; }
-    public Integer getTimeLimit() { return timeLimit; }
-    public void setTimeLimit(Integer timeLimit) { this.timeLimit = timeLimit; }
-    public List<Question> getQuestions() { return questions; }
-    public List<QuizSubmission> getQuizSubmissions() { return quizSubmissions; }
+    public Module getModule() {
+        return module;
+    }
+
+    public void setModule(Module module) {
+        this.module = module;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public Integer getTimeLimit() {
+        return timeLimit;
+    }
+
+    public void setTimeLimit(Integer timeLimit) {
+        this.timeLimit = timeLimit;
+    }
+
+    public List<Question> getQuestions() {
+        return questions;
+    }
+
+    public List<QuizSubmission> getQuizSubmissions() {
+        return quizSubmissions;
+    }
 
     public void addQuestion(Question question) {
         questions.add(question);

@@ -1,3 +1,7 @@
 package com.example.learningplatform.enums;
 
-public enum SubmissionStatus { SUBMITTED, REVIEWED, ACCEPTED }
+public enum SubmissionStatus {
+    SUBMITTED,
+    REVIEWED,
+    ACCEPTED
+}

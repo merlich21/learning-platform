@@ -2,6 +2,7 @@ package com.example.learningplatform.entity;
 
 import jakarta.persistence.*;
 import com.example.learningplatform.enums.*;
+
 import java.time.*;
 import java.util.*;
 
@@ -14,7 +15,15 @@ public class Tag extends BaseEntity {
     @ManyToMany(mappedBy = "tags", fetch = FetchType.LAZY)
     private Set<Course> courses = new LinkedHashSet<>();
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
-    public Set<Course> getCourses() { return courses; }
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public Set<Course> getCourses() {
+        return courses;
+    }
 }

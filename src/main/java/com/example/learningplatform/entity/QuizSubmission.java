@@ -2,6 +2,7 @@ package com.example.learningplatform.entity;
 
 import jakarta.persistence.*;
 import com.example.learningplatform.enums.*;
+
 import java.time.*;
 import java.util.*;
 
@@ -22,12 +23,35 @@ public class QuizSubmission extends BaseEntity {
     @Column(nullable = false)
     private LocalDateTime takenAt;
 
-    public Quiz getQuiz() { return quiz; }
-    public void setQuiz(Quiz quiz) { this.quiz = quiz; }
-    public User getStudent() { return student; }
-    public void setStudent(User student) { this.student = student; }
-    public int getScore() { return score; }
-    public void setScore(int score) { this.score = score; }
-    public LocalDateTime getTakenAt() { return takenAt; }
-    public void setTakenAt(LocalDateTime takenAt) { this.takenAt = takenAt; }
+    public Quiz getQuiz() {
+        return quiz;
+    }
+
+    public void setQuiz(Quiz quiz) {
+        this.quiz = quiz;
+    }
+
+    public User getStudent() {
+        return student;
+    }
+
+    public void setStudent(User student) {
+        this.student = student;
+    }
+
+    public int getScore() {
+        return score;
+    }
+
+    public void setScore(int score) {
+        this.score = score;
+    }
+
+    public LocalDateTime getTakenAt() {
+        return takenAt;
+    }
+
+    public void setTakenAt(LocalDateTime takenAt) {
+        this.takenAt = takenAt;
+    }
 }
