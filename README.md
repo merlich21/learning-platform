@@ -98,6 +98,7 @@ learning-platform/
     └── resources/application-test.properties
 ```
 
+Архитектура приложения (слоистая, монолит):
 
 ![img.png](img.png)
 
