@@ -9,4 +9,4 @@ target/
 application-local.properties
 *.log
 .DS_Store
-*.md
+
